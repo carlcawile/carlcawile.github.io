@@ -680,6 +680,17 @@ header {
   font-weight: 500;
 }
 
+.card p.note {
+  font-size: 13px;
+  border-left: 2px solid var(--accent);
+  padding-left: 12px;
+}
+
+.card p.note b {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Experience */
 .timeline {
   border-top: 1px solid var(--border);

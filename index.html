@@ -4,7 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Carl Cawile | Web Developer &amp; Automation Specialist</title>
-  <meta name="description" content="Carl Cawile — Web Developer, Automation Specialist and Systems Builder.">
+  <meta name="description" content="Carl Cawile — Web Developer and AI Automation Specialist. Websites, n8n + OpenAI automations, and business systems.">
+  <link rel="canonical" href="https://carlcawile.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carlcawile.github.io/">
+  <meta property="og:title" content="Carl Cawile | Web Developer &amp; AI Automation Specialist">
+  <meta property="og:description" content="Websites, AI-assisted automations, and business systems — with 7+ years in software.">
+  <meta property="og:image" content="https://carlcawile.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://carlcawile.github.io/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -30,17 +40,18 @@
 
     <!-- Hero -->
     <section class="hero c">
-      <div class="ey">WEB DEVELOPMENT · AUTOMATION · SYSTEMS</div>
+      <div class="ey">WEB DEVELOPMENT · AI AUTOMATION · SYSTEMS</div>
       <h1>I build websites,<br><span>automations &amp; business systems.</span></h1>
-      <p>I'm Carl, a Web Developer and Automation Specialist with 7+ years in software, from C++ and SQL to WordPress, low-code tools and automation. I build practical digital solutions that improve workflows, connect tools, and solve real business problems.</p>
+      <p>I'm Carl, a Web Developer and Automation Specialist with 7+ years in software, from C++ and SQL to WordPress, low-code tools and automation. I build practical systems that take repetitive work off a team's plate, using AI where it actually saves time: OpenAI steps inside n8n workflows, and Claude Code to build full apps.</p>
       <div class="buttons">
         <a class="btn primary" href="#work">View my work ↗</a>
-        <a class="btn secondary" href="#contact">Let's work together</a>
+        <a class="btn secondary" href="resume.pdf" target="_blank" rel="noopener">Download résumé</a>
       </div>
       <div class="tags">
         <span>WordPress</span>
         <span>GoHighLevel</span>
         <span>n8n</span>
+        <span>OpenAI</span>
         <span>Google Apps Script</span>
         <span>Monday.com</span>
         <span>React / TypeScript</span>
@@ -104,7 +115,8 @@
           <div class="cardbody">
             <div class="type">Internal Tool · Full Stack</div>
             <h3>QA App — Automated Site Scanner</h3>
-            <p>An internal QA platform for the team's websites. One click crawls a site in headless Chrome and checks links, images, accessibility, speed, JavaScript errors and the phone layout. Each issue is tracked across scans (new, open, fixed, reopened), linked to GitHub commits and server errors, and critical problems email the assigned developer.</p>
+            <p>An internal QA platform for the team's websites. One click crawls a site in headless Chrome and checks links, images, accessibility, speed, JavaScript errors and the phone layout. Each issue is tracked across scans (new, open, fixed, reopened), linked to GitHub commits and server errors.</p>
+            <p class="note"><b>When something breaks:</b> critical problems email the assigned developer right away, with the browser error, the matching server error and the commit that likely caused it.</p>
             <div class="stack">
               <span>React</span>
               <span>TypeScript</span>
@@ -124,6 +136,7 @@
             <div class="type">Python · Cloud · Desktop</div>
             <h3>PickleReel — Automatic Pickleball Highlights</h3>
             <p>Court cameras record the match. The engine listens for paddle hits, measures player movement, and finds and ranks the best rallies, even with noisy courts next door. Players scan a QR code to get branded highlight clips. It ships as a Windows installer for each club's PC, with a cloud app linking courts to phones.</p>
+            <p class="note"><b>Result:</b> on a 12-minute test at a busy facility, it split a 42-second "rally" into the three real points it was. <b>When something breaks:</b> if the camera's mic is off, it finds rallies from player movement instead, and if the app stops, Windows restarts it within seconds.</p>
             <div class="stack">
               <span>Python</span>
               <span>FFmpeg</span>
@@ -165,7 +178,7 @@
 
         <article class="card reveal">
           <div class="cardtop gallery">
-            <small>05 / AUTOMATION</small>
+            <small>05 / AI AUTOMATION</small>
             <a class="gallery-view" target="_blank" rel="noopener">View full ↗</a>
             <div class="shots">
               <img src="images/blog-automation-workflow.webp" alt="n8n workflow automating blog publishing from Monday.com to WordPress, including AI content generation and image generation steps" data-caption="Full n8n automation workflow" class="active" loading="lazy" decoding="async">
@@ -178,12 +191,13 @@
             </div>
           </div>
           <div class="cardbody">
-            <div class="type">Automation · n8n</div>
-            <h3>Automated Blog Publishing</h3>
-            <p>Connected the team's Monday.com content workflow to WordPress with n8n to reduce repetitive manual blog publishing work.</p>
+            <div class="type">AI Automation · n8n</div>
+            <h3>AI-Assisted Blog Publishing</h3>
+            <p>Each blog post used to be moved into WordPress by hand, with a category and featured image picked for it. Now an n8n workflow runs on a schedule: it picks up posts marked ready in Monday.com, pulls the written content and cleans the HTML, has OpenAI choose the category and generate a featured image, publishes to WordPress, and updates the Monday item.</p>
             <div class="stack">
-              <span>Monday.com</span>
               <span>n8n</span>
+              <span>OpenAI</span>
+              <span>Monday.com</span>
               <span>WordPress</span>
             </div>
           </div>
@@ -281,8 +295,8 @@
           <div class="service reveal">
             <div class="ey">02</div>
             <h3>Automation</h3>
-            <p>Connecting tools and automating repetitive workflows so teams spend less time moving data manually.</p>
-            <strong>n8n · Monday.com · Apps Script · Google Sheets</strong>
+            <p>Connecting tools and automating repetitive workflows, with AI steps where they save real time, so teams spend less time moving data by hand.</p>
+            <strong>n8n · OpenAI · Monday.com · Apps Script · Google Sheets</strong>
           </div>
           <div class="service reveal">
             <div class="ey">03</div>
@@ -376,6 +390,7 @@
         <span>n8n</span>
         <span>Google Apps Script</span>
         <span>Google Sheets</span>
+        <span>OpenAI</span>
         <span>Webflow</span>
         <span>Kajabi</span>
         <span>APIs &amp; Webhooks</span>
@@ -406,6 +421,7 @@
         <div class="buttons">
           <a class="btn primary" href="mailto:carlcawile@gmail.com">Email me ↗</a>
           <a class="btn secondary" href="https://www.linkedin.com/in/carlcawile/" target="_blank">LinkedIn ↗</a>
+          <a class="btn secondary" href="resume.pdf" target="_blank" rel="noopener">Résumé ↓</a>
         </div>
       </div>
     </section>
